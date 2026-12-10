@@ -1,89 +1,66 @@
-# 🏏 Bat Ball Stump Game 🎮
+# 🏏 Bat Ball Stump
 
-**▶ Try it live:** [parshvigoyal.github.io/cricket-small-game](https://parshvigoyal.github.io/cricket-small-game/)
+**▶ Play it live:** [parshvigoyal.github.io/cricket-small-game](https://parshvigoyal.github.io/cricket-small-game/)
 
-
-Hi everyone 👋✨  
-
-This is a fun mini cricket game project built using **HTML, CSS, and JavaScript** 💻🔥  
-The game is inspired by the classic **Bat 🏏 Ball ⚾ Stump 🪵** game where the user competes against the computer 🤖
-
-This project helped me practice:
-- 🌐 HTML structure
-- 🎨 Basic CSS styling
-- ⚡ JavaScript logic
-- 🎲 Random number generation
-- 💾 Local Storage
-- 🧠 Game decision making
+A mini cricket game against the computer, built with **HTML, CSS and JavaScript**. Bat hits Ball, Ball breaks Stump, Stump stops Bat.
 
 ---
 
-## ✨ Latest update
+## 🎮 How to play
 
-- 🎯 Results appear on the page instead of pop-up alerts
+Pick **Bat**, **Ball** or **Stump** (or press **1**, **2** or **3**). The computer picks at random, and the result appears on the page:
+
+- 🏏 Bat beats Ball
+- ⚾ Ball beats Stump
+- 🪵 Stump beats Bat
+- 🤝 The same move is a tie
+
+---
+
+## ✨ Features
+
+- 🎯 Results shown on the page, not in pop-up alerts
 - 🏆 Scoreboard for wins, ties and losses, saved in your browser
-- 🔥 Win streak and best streak
-- 🕑 The last 8 rounds are shown as chips
-- ⌨️ Keyboard play: press **1**, **2** or **3**
-- 🔄 Reset button, and a new galaxy look that works on phones
+- 🔥 Current win streak and best streak
+- 🕑 The last 8 rounds shown as chips
+- ⌨️ Keyboard play with 1, 2 and 3
+- 🔄 Reset button
+- 📱 Galaxy-themed design that works on phones
 
 ---
 
-# 🚀 About The Project
-
-In this game, the player can choose:
-
-- 🏏 Bat
-- ⚾ Ball
-- 🪵 Stump
-
-The computer randomly selects its move 🤖🎲  
-
-Based on the choices:
-- ✅ User can win
-- ❌ Computer can win
-- 🤝 Match can tie
-
-The score is automatically saved using **Local Storage** 💾 so it remains even after refreshing the page 🔥
-
----
-
-# ✨ Features
-
-✅ Interactive gameplay 🎮  
-✅ Random computer choices 🤖  
-✅ Score tracking system 📊  
-✅ Local Storage support 💾  
-✅ Beginner-friendly JavaScript project 🌱  
-✅ Simple and clean UI 🎨  
-
----
-
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 - 🌐 HTML5
 - 🎨 CSS3
-- ⚡ JavaScript
+- ⚡ JavaScript (no libraries) with `localStorage`
 
 ---
 
-# 📚 What I Learned
+## 🗂 Project structure
 
-Through this project, I learned:
+```
+index.html    the game
+cricket.css   styles
+cricket.js    game logic, scoring, streaks and saving
+cricket.html  redirects to index.html (old link)
+```
 
-- 🧠 JavaScript conditions and logic
-- 🎲 Random number generation using `Math.random()`
-- 💾 Using Local Storage in JavaScript
-- 🖱 Handling button click events
-- 📊 Updating scores dynamically
+## ▶️ Run it locally
 
-This project improved my confidence in JavaScript basics 🚀✨
+Download or clone the repo and open `index.html` in your browser.
 
 ---
 
-# 👩‍💻 Author
+## 📚 What I learned
 
-## 🌸 Parshvi Goyal
+- 🧠 Game logic with conditions
+- 🎲 Random choices with `Math.random()`
+- 💾 Saving the score with `localStorage`
+- ⌨️ Handling clicks and key presses with the same function
 
-🔗 GitHub Profile:  
-https://github.com/parshvigoyal
+---
+
+## 👩‍💻 Author
+
+**Parshvi Goyal** · [Portfolio](https://parshvigoyal.github.io/parshvi-portfolio/) · [GitHub](https://github.com/parshvigoyal)
