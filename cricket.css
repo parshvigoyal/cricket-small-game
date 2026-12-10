@@ -1,0 +1,48 @@
+:root{--ink:#04050c;--panel:#0b0d1f;--panel2:#121530;--line:#2a2f57;--paper:#eef0ff;--muted:#9ba1c4;--nebula:#b49bff;--aurora:#7af0d2;--pink:#ff8fc8;--danger:#ff7a8a;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{background:radial-gradient(900px 500px at 10% -10%,rgba(180,155,255,.18),transparent 60%),radial-gradient(700px 500px at 110% 110%,rgba(122,240,210,.12),transparent 60%),var(--ink);color:var(--paper);font:16px/1.5 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,64px) 16px 32px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--aurora);outline-offset:2px}
+h1{font-weight:800;letter-spacing:-.02em;font-size:clamp(30px,6vw,40px);line-height:1.1}
+.sub{color:var(--muted);margin-top:6px}
+.card{width:min(560px,100%);background:linear-gradient(180deg,rgba(18,21,48,.9),rgba(11,13,31,.92));border:1px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,28px);box-shadow:0 30px 80px -40px rgba(0,0,0,.8);margin-top:24px}
+.foot{margin-top:auto;padding-top:32px;color:var(--muted);font-size:13px;text-align:center}
+.foot a{color:var(--nebula);text-decoration:none;font-weight:600}
+.foot a:hover{text-decoration:underline}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(1px 1px at 12% 20%,#fff8,transparent),radial-gradient(1px 1px at 80% 12%,#fff6,transparent),radial-gradient(1.5px 1.5px at 60% 70%,#b49bff99,transparent),radial-gradient(1px 1px at 30% 85%,#7af0d277,transparent),radial-gradient(1px 1px at 92% 60%,#fff5,transparent),radial-gradient(1px 1px at 45% 40%,#fff4,transparent)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* bat ball stump */
+header{text-align:center}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:var(--ink);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.stat b{display:block;font-size:28px;font-weight:800;line-height:1.1}
+.stat span{color:var(--muted);font-size:13px}
+.win b{color:var(--aurora)}.lost b{color:var(--pink)}.tie b{color:var(--nebula)}
+.arena{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:22px 0 6px}
+.side{display:flex;flex-direction:column;align-items:center;gap:6px}
+.who{color:var(--muted);font-size:13px;font-weight:600}
+.pick{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font-size:44px;background:var(--ink);border:2px solid var(--line);transition:border-color .2s}
+.pick.won{border-color:var(--aurora);box-shadow:0 0 30px -6px var(--aurora)}
+.pick.lost{border-color:var(--pink);opacity:.75}
+.pick.shake{animation:shake .45s ease-in-out}
+@keyframes shake{25%{transform:translateY(-8px)}50%{transform:translateY(0)}75%{transform:translateY(-5px)}}
+.vs{color:var(--muted);font-weight:800}
+.verdict{text-align:center;font-size:20px;font-weight:800;min-height:30px;margin-bottom:18px}
+.verdict.win{color:var(--aurora)}.verdict.lost{color:var(--pink)}.verdict.tie{color:var(--nebula)}
+.verdict small{display:block;font-size:14px;font-weight:400;color:var(--muted)}
+.moves{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.moves button{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 6px;border-radius:16px;border:1px solid var(--line);background:var(--panel2);font-weight:700;transition:transform .08s,border-color .15s}
+.moves button:hover{border-color:var(--nebula)}
+.moves button:active{transform:scale(.96)}
+.moves button:disabled{opacity:.6;cursor:wait}
+.ico{font-size:30px}
+kbd{position:absolute;top:6px;right:8px;font:600 11px/1 ui-monospace,monospace;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:2px 4px}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:16px;color:var(--muted);font-size:14px;min-height:22px}
+.link{background:none;border:0;color:var(--muted);font-size:14px}
+.link:hover{color:var(--pink)}
+.recent{list-style:none;padding:0;margin-top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.recent li{font-size:12.5px;padding:4px 9px;border-radius:999px;background:var(--ink);border:1px solid var(--line);color:var(--muted)}
+.recent li.win{border-color:rgba(122,240,210,.5)}.recent li.lost{border-color:rgba(255,143,200,.5)}
+@media (max-width:420px){.pick{width:76px;height:76px;font-size:34px}}

@@ -1,5 +1,8 @@
 # 🏏 Bat Ball Stump Game 🎮
 
+**▶ Try it live:** [parshvigoyal.github.io/cricket-small-game](https://parshvigoyal.github.io/cricket-small-game/)
+
+
 Hi everyone 👋✨  
 
 This is a fun mini cricket game project built using **HTML, CSS, and JavaScript** 💻🔥  
@@ -12,6 +15,17 @@ This project helped me practice:
 - 🎲 Random number generation
 - 💾 Local Storage
 - 🧠 Game decision making
+
+---
+
+## ✨ Latest update
+
+- 🎯 Results appear on the page instead of pop-up alerts
+- 🏆 Scoreboard for wins, ties and losses, saved in your browser
+- 🔥 Win streak and best streak
+- 🕑 The last 8 rounds are shown as chips
+- ⌨️ Keyboard play: press **1**, **2** or **3**
+- 🔄 Reset button, and a new galaxy look that works on phones
 
 ---
 

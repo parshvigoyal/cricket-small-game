@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bat Ball Stump by Parshvi Goyal</title>
+  <meta name="description" content="Bat Ball Stump: a cricket twist on rock-paper-scissors. Play against the computer; your score is saved.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cricket.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header>
+    <h1>Bat Ball Stump</h1>
+    <p class="sub">Bat hits Ball. Ball breaks Stump. Stump stops Bat.</p>
+  </header>
+
+  <main class="card game">
+    <div class="board" aria-label="Score">
+      <div class="stat win"><b id="s-win">0</b><span>Won</span></div>
+      <div class="stat tie"><b id="s-tie">0</b><span>Tied</span></div>
+      <div class="stat lost"><b id="s-lost">0</b><span>Lost</span></div>
+    </div>
+
+    <section class="arena" aria-live="polite">
+      <div class="side"><span class="who">You</span><span class="pick" id="you">?</span></div>
+      <span class="vs">vs</span>
+      <div class="side"><span class="who">Computer</span><span class="pick" id="cpu">?</span></div>
+    </section>
+    <p class="verdict" id="verdict">Pick a move to start.</p>
+
+    <div class="moves" role="group" aria-label="Your move">
+      <button data-move="Bat"><span class="ico">🏏</span>Bat<kbd>1</kbd></button>
+      <button data-move="Ball"><span class="ico">⚾</span>Ball<kbd>2</kbd></button>
+      <button data-move="Stump"><span class="ico">🪵</span>Stump<kbd>3</kbd></button>
+    </div>
+
+    <div class="meta">
+      <span id="streak"></span>
+      <button class="link" id="reset" type="button">Reset score</button>
+    </div>
+    <ol class="recent" id="recent" aria-label="Last rounds"></ol>
+  </main>
+
+  <p class="foot">A mini project by Parshvi Goyal · <a href="https://github.com/parshvigoyal/cricket-small-game">Source</a> · <a href="https://parshvigoyal.github.io/parshvi-portfolio/">Portfolio</a></p>
+  <script src="cricket.js"></script>
+</body>
+</html>
